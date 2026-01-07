@@ -4,7 +4,7 @@
 - Educator passionate about **special needs learning** (ages 2–12, autism focus)  
 - Creator of **visual and digital resources**: social stories, flashcards, posters, and classroom tools  
 - Currently building skills in **Git, open-source collaboration, and digital resource design**  
-- My name is Joy Orji, a special needs educator, community volunteer, ABA therapist (in training) and an emerging software engineer with a strong passion for creating inclusive, accessible, and impactful digital solutions. I am currently deepening my skills in software engineering through the ALX program, with a focus on building tools that bridge learning gaps and serve underserved communities. I also express my creativity through baking and cooking, using it as a form of connection, therapy, and care.
+- My name is Joy Orji, a special needs educator, community volunteer, ABA therapist and an emerging software engineer with a strong passion for creating inclusive, accessible, and impactful digital solutions. I am currently deepening my skills in software engineering through the ALX program, with a focus on building tools that bridge learning gaps and serve underserved communities. I also express my creativity through baking and cooking, using it as a form of connection, therapy, and care.
 
 ## 🎯 Objective  
 Blending **education, creativity, and technology** to design inclusive learning resources while exploring GitHub and open-source development.  
